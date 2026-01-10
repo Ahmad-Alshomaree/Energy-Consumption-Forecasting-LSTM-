@@ -23,8 +23,10 @@ Energy is one of the largest volatile expenses for modern enterprises and utilit
 - **Actionable Feedback:** Integration with Energy Management Systems (EMS) to trigger automated saving protocols.
 
 # 📊 Business Impact Summary
-Capability,Impact on ROI
-Accurate Forecasting,"Reduction in ""Demand Charges"" on utility bills."
-Peak Load Shaving,Lowered infrastructure maintenance costs due to reduced strain.
-Automated Analysis,Frees up energy managers to focus on high-level strategy rather than data entry.
-Renewable Integration,Maximizes the use of on-site solar/wind by predicting when it will be most needed.
+
+| Capability               | Impact on ROI                                                                |
+|----------------------:|---------------------------------------------------------------------------------|
+| Accurate Forecasting  | "Reduction in ""Demand Charges"" on utility bills."                             |
+| Peak Load Shaving     | Lowered infrastructure maintenance costs due to reduced strain.                 |
+| Automated Analysis    | Frees up energy managers to focus on high-level strategy rather than data entry.|
+| Renewable Integration | Maximizes the use of on-site solar/wind by predicting when it will be most needed.|
